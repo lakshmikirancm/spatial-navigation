@@ -1,0 +1,11 @@
+{
+  "name": "spatial-navigation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Says out loud what is in front of a phone camera, and which direction it is in",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4400 --bind 127.0.0.1 -d public",
+    "test": "node --test"
+  }
+}
